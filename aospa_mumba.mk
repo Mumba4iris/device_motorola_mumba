@@ -32,7 +32,4 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemDevice=mumba \
     SystemName=mumba
 
-# Blur
-TARGET_USES_BLUR := true
-
 endif
